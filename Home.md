@@ -1,4 +1,7 @@
 > Welcome to the Heaven-Pay wiki!
 
+### Convetion
+- [Convention](./convention)
+
 ### Today Review
 - [2021.10.20](./2021.10.20)
