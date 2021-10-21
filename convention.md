@@ -30,16 +30,16 @@
 9. getter/setter/프로퍼티를 쓰지 않는다.
 
 ### commit rule
-- fix :
-- feat : 
-- hotfix :
-- test :
-- refactor :
-- docs :
-- chore :
+- fix : 구현된 기능을 고치기!
+- feat : 특정 기능!
+- hotfix : 급하게 고쳐야 되는 부분!!
+- test : product code에 대한 testing~
+- refactor : 코드 리펙토링!
+- docs : 문서 정리!
+- chore : compile과 상관없는 잡일!!
 
 ### pull request
-- 무엇을, 어떻게, 왜
+- 무엇을, 어떻게, 왜 -> 템플릿 적용하기
 
 ### Issue
-- 무엇을, 어떻게, 왜
+- 무엇을, 어떻게, 왜 -> 템플릿 적용하기
