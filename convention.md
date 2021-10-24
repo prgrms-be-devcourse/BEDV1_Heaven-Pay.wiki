@@ -43,3 +43,12 @@
 
 ### Issue
 - 무엇을, 어떻게, 왜 -> 템플릿 적용하기
+
+### lombok
+- getter
+- allargs
+- requiredargs
+- builder
+- equalsAndHashCode
+- toString
+
