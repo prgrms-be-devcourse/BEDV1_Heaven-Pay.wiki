@@ -20,6 +20,9 @@
 ### 10 / 23 (1 week)
 - 공통 엔티티 구현 진행
 
+### 10 / 24 (1 week)
+- ERD 리펙토링
+- Spring Project Setting
 
 ### 10 / 29 (2 week)
 
