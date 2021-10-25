@@ -57,3 +57,5 @@
 - equalsAndHashCode
 - toString
 
+### Dto Validation
+- Regex 적극활용
