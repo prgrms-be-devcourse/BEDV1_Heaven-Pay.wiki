@@ -44,6 +44,11 @@
 ### Issue
 - 무엇을, 어떻게, 왜 -> 템플릿 적용하기
 
+### Branch 전략
+- main
+  + develope
+    + {도매안이름}/{기능명}
+
 ### lombok
 - getter
 - allargs
