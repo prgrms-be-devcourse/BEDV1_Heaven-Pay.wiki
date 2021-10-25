@@ -58,4 +58,4 @@
 - toString
 
 ### Dto Validation
-- Regex 적극활용
+- Regex, Pattern 적극활용
