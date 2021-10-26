@@ -59,3 +59,14 @@
 
 ### Dto Validation
 - Regex, Pattern 적극활용
+
+### URL `member를 예시로~`
+|Http Method|feat|url|etc|
+|GET|조회|`/api/v1/members` <br> `/api/v1/members/{memberId}`|-|
+|POST|생성|`/api/v1/members`|-|
+|PATCH|수정|`/api/v1/members/{memberId}`|-|
+|PUT|수정|`/api/v1/members/{memberId}`|-|
+|DELETE|삭제|`/api/v1/members/{memberId}`|-|
+
+
+
