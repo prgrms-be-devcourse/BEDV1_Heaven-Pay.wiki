@@ -46,6 +46,10 @@
 - 무엇을, 어떻게, 왜 -> 템플릿 적용하기
 - 이슈와 PR은 1대1로 관리
 
+### Merge 전략
+- feature -> develop : 스쿼시 방식
+- develop -> main : rebase 방식
+
 ### Branch 전략
 - main
   + develope
