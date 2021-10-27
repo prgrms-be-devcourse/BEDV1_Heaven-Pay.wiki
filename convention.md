@@ -47,7 +47,7 @@
 ### Branch 전략
 - main
   + develope
-    + {도매안이름}/{기능명}
+    + feature/#{이슈번호}-{기능명}
 
 ### lombok
 - getter
